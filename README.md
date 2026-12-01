@@ -125,3 +125,28 @@ Vellum Browser is **closed-source software**:
 - Official builds are distributed **exclusively through official Releases** published by the copyright holder.
 
 See the full legal terms in [LICENSE](./LICENSE).
+
+## 📥 Installation
+
+### Windows
+1. Download the `Vellum Browser Setup *.exe` installer from the [Releases](https://github.com/keqingexe/Vellum-Browser/releases) page.
+2. Run the installer and set Vellum Browser as your default browser from Settings.
+
+### Linux (Ubuntu / Debian)
+1. Download the `.deb` package from [Releases](https://github.com/keqingexe/Vellum-Browser/releases).
+2. Install via terminal:
+   ```bash
+   sudo apt install ./vellum-browser-desktop_*.deb
+   ```
+
+### Linux (Arch Linux / Other Distros — AppImage)
+1. Download the `.AppImage` file from [Releases](https://github.com/keqingexe/Vellum-Browser/releases).
+2. Move it to a permanent directory and make it executable:
+   ```bash
+   mkdir -p ~/Applications
+   mv ~/Downloads/Vellum-Browser-*.AppImage ~/Applications/VellumBrowser.AppImage
+   chmod +x ~/Applications/VellumBrowser.AppImage
+   ```
+3. **Default Browser & Menu Integration:**
+   - Open **Vellum Browser → Settings** and click **Make Default Browser** (ensure the `.AppImage` is in its permanent folder first so the desktop entry path remains valid).
+   - *Tip for Arch / Wayland users:* You can also integrate the AppImage cleanly into your application launcher using **Gear Lever** or **AppImageLauncher**.
